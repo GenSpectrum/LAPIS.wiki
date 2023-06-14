@@ -2,7 +2,6 @@ Welcome to the LAPIS wiki!
 Page Structure:
 
 * Introduction
-
   * Tutorial
     * Enduser
       * Retrieve and plot data in R
@@ -11,13 +10,11 @@ Page Structure:
       * Tutorial for (Variant queries)
     * Maintainer
       * Start your own LAPIS-SILO instance
-
   * How-to Guides
     * Enduser
-      *
+      * Fill dataframe
     * Maintainer
       * 
-
   * Explanation
     * Variant query
     * Data version
@@ -26,11 +23,9 @@ Page Structure:
     * Ambiguous symbols
     * Pango lineage query
     * System Architecture (LAPIS-SILO)
-
   * Reference
     * Query Format
     * Endpoints
     * Variant query
     * Database config
-
   * Glossary 
