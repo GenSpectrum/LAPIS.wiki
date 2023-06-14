@@ -3,7 +3,7 @@ Page Structure:
 
 * Introduction
 
- * Tutorial
+  * Tutorial
   * Enduser
    * Retrieve and plot data in R
    * Retrieve and plot data in python
