@@ -10,6 +10,7 @@ Page Structure:
     * Tutorial for (Variant queries)
   * Maintainer
     * Start your own LAPIS-SILO instance
+    * Support incomplete dates
 * How-to Guides
   * Enduser
     * Fill dataframe
