@@ -1,4 +1,6 @@
-Welcome to the LAPIS wiki!
+# This wiki is about the upcoming LAPIS version 2 and is still in the early phase. It is not yet ready-to-use!
+
+
 Page Structure:
 
 * Introduction
