@@ -10,7 +10,7 @@ Page Structure:
     * Tutorial for (Variant queries)
   * Maintainer
     * Start your own LAPIS-SILO instance
-    * Support incomplete dates
+    * Support partial dates and year, month, and week fields
 * How-to Guides
   * Enduser
     * Fill dataframe
