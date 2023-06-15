@@ -22,6 +22,5 @@ A filter for `pango_lineage=B.1.*` or equivalently `pango_lineage=B.1*` will res
     B.1
     B.1.1.279
     B.1.1.617.2.9
-    B.6.6
     AY.1
 
