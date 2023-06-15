@@ -4,7 +4,7 @@ Page Structure:
 * Introduction
 * Tutorial
   * Enduser
-    * Retrieve and plot data in R
+    * Plot the global distribution of all sequences in R
     * Retrieve and plot data in python
     * Build a subsampled phylogenetic tree
     * Tutorial for (Variant queries)
